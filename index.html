@@ -5,12 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Victory Asphalt Services | Colorado Springs Asphalt Paving &amp; Striping</title>
   <meta name="description" content="Victory Asphalt Services — Colorado Springs commercial asphalt paving, parking lot striping, crack fill, seal coat, and ADA markings. Locally owned. Free estimates. Call (719) 393-5654.">
-  <link rel="canonical" href="https://ewhardage.github.io/victory-asphalt/">
+  <link rel="canonical" href="https://victoryasphaltservices.com/">
   <meta property="og:title" content="Victory Asphalt Services | Colorado Springs Asphalt Paving &amp; Striping">
   <meta property="og:description" content="Commercial asphalt paving, parking lot striping, and crack fill for Colorado Springs businesses. Faith-driven. Free estimates. (719) 393-5654.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://ewhardage.github.io/victory-asphalt/">
+  <meta property="og:url" content="https://victoryasphaltservices.com/">
+  <meta property="og:image" content="https://victoryasphaltservices.com/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#1b2a6e">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
@@ -21,10 +27,10 @@
     "@graph": [
       {
         "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
-        "@id": "https://ewhardage.github.io/victory-asphalt/#business",
+        "@id": "https://victoryasphaltservices.com/#business",
         "name": "Victory Asphalt Services",
         "description": "Colorado Springs commercial asphalt contractor specializing in parking lot paving, striping, crack fill, seal coat, milling, overlay, and ADA-compliant markings for restaurants, retailers, gas stations, warehouses, and property managers.",
-        "url": "https://ewhardage.github.io/victory-asphalt/",
+        "url": "https://victoryasphaltservices.com/",
         "telephone": "+17193935654",
         "email": "Chase@victoryasphaltservices.com",
         "address": {
@@ -663,10 +669,18 @@
 
     @media (max-width: 768px) {
       .nav { padding: 0 20px; }
-      .nav-links, .nav-cta-btn { display: none; }
+      .nav-links { display: none; }
+      .nav-cta-btn { padding: 10px 12px; font-size: 11px; letter-spacing: 0.06em; margin-left: auto; margin-right: 12px; }
+      .nav-brand { gap: 8px; }
+      .nav-logo-img { height: 38px; }
+      .nav-brand-sub { white-space: nowrap; letter-spacing: 0.18em; }
+    }
+    @media (max-width: 420px) {
+      .nav-brand-sub { display: none; }
       .nav-toggle { display: flex; }
 
-      .hero-content { padding: 0 24px 72px; }
+      .hero-content { padding: 0 24px 72px; max-width: 100%; }
+      .hero-h1 { font-size: clamp(40px, 12.5vw, 96px); }
       .services, .gallery-inner, .about, .contact { padding: 72px 24px; }
 
       .services-heading { flex-direction: column; gap: 16px; }
@@ -773,6 +787,13 @@
         <p class="service-desc">From localized asphalt patches to mill-and-overlay resurfacing, we repair damaged sections and restore commercial lots without overbuilding the whole site.</p>
         <a href="#contact" class="service-action">Get a Quote</a>
       </div>
+
+      <div class="service-row reveal">
+        <span class="service-num" aria-hidden="true">04</span>
+        <h3 class="service-name">ADA Compliance Markings</h3>
+        <p class="service-desc">Handicap stall markings, access aisles, and blue symbols that meet federal ADA requirements and Colorado state standards, so your lot stays accessible and code-compliant.</p>
+        <a href="#contact" class="service-action">Get a Quote</a>
+      </div>
     </div>
   </section>
 
@@ -800,9 +821,9 @@
         </button>
         <button class="gi reveal"
           onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt)"
-          aria-label="View: Fresh striping at convenience store parking lot">
+          aria-label="View: Fresh yellow striping at Shell gas station and convenience store">
           <img src="images/gallery-4.jpg"
-            alt="Fresh striping at convenience store parking lot" loading="lazy" decoding="async">
+            alt="Fresh yellow striping at Shell gas station and convenience store parking lot" loading="lazy" decoding="async">
           <div class="gi-overlay" aria-hidden="true">
             <div class="gi-zoom">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
@@ -856,8 +877,8 @@
         </button>
         <button class="gi reveal"
           onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt)"
-          aria-label="View: Fresh striping at Shell gas station">
-          <img src="images/gallery-4.jpg" alt="Fresh striping at Shell gas station" loading="lazy" decoding="async">
+          aria-label="View: Freshly sealed access drive at warehouse property">
+          <img src="images/gallery-8.jpg" alt="Freshly sealed asphalt access drive at commercial warehouse property" loading="lazy" decoding="async">
           <div class="gi-overlay" aria-hidden="true"><div class="gi-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg></div></div>
         </button>
         <button class="gi reveal"
@@ -935,7 +956,7 @@
         </details>
         <details class="faq-item reveal">
           <summary class="faq-q">How quickly can I get a free estimate?</summary>
-          <p class="faq-a">We respond to all estimate requests the same day. Call us at <a href="tel:7193935654">(719) 393-5654</a> or fill out the form below and we will get back to you fast.</p>
+          <p class="faq-a">We respond to all estimate requests the same day. Call us at <a href="tel:+17193935654">(719) 393-5654</a> or fill out the form below and we will get back to you fast.</p>
         </details>
         <details class="faq-item reveal">
           <summary class="faq-q">What types of commercial properties do you serve?</summary>
@@ -960,7 +981,7 @@
         <div class="contact-details">
           <div class="cd">
             <span class="cd-label">Phone</span>
-            <a href="tel:7193935654" class="cd-val">(719) 393-5654</a>
+            <a href="tel:+17193935654" class="cd-val">(719) 393-5654</a>
           </div>
           <div class="cd">
             <span class="cd-label">Email</span>
@@ -984,6 +1005,8 @@
         <input type="hidden" name="_subject" value="New Estimate Request — Victory Asphalt">
         <input type="hidden" name="_captcha" value="false">
         <input type="hidden" name="_template" value="table">
+        <!-- Spam trap: hidden from people, bots fill it and Formsubmit drops the submission -->
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
 
         <div class="form-row">
           <div class="form-group">
@@ -1034,7 +1057,7 @@
         <h3 class="success-title">Request Sent</h3>
         <p class="success-body">
           We received your estimate request and will be in touch within a few hours.
-          If you need to reach us sooner, call <a href="tel:7193935654">(719) 393-5654</a>.
+          If you need to reach us sooner, call <a href="tel:+17193935654">(719) 393-5654</a>.
         </p>
       </div>
     </div>
@@ -1084,14 +1107,14 @@
       <div class="footer-col">
         <p class="footer-col-title">Contact</p>
         <ul>
-          <li><a href="tel:7193935654">(719) 393-5654</a></li>
+          <li><a href="tel:+17193935654">(719) 393-5654</a></li>
           <li><a href="mailto:Chase@victoryasphaltservices.com">Chase@victoryasphaltservices.com</a></li>
           <li><a href="#contact">Colorado Springs Area</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <p class="footer-copy">© 2025 Victory Asphalt Services. All rights reserved.</p>
+      <p class="footer-copy">© <span id="year">2026</span> Victory Asphalt Services. All rights reserved.</p>
     </div>
   </footer>
 
@@ -1158,8 +1181,13 @@
     }, { threshold: 0.08 });
     document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
 
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
     // Lightbox
+    let lbReturnFocus = null;
     function openLightbox(src, alt) {
+      lbReturnFocus = document.activeElement;
       const img = document.getElementById('lightboxImg');
       img.src = src;
       img.alt = alt || '';
@@ -1168,11 +1196,23 @@
       document.querySelector('.lb-close').focus();
     }
     function closeLightbox() {
-      document.getElementById('lightbox').classList.remove('open');
+      const lb = document.getElementById('lightbox');
+      if (!lb.classList.contains('open')) return;
+      lb.classList.remove('open');
       document.body.style.overflow = '';
+      if (lbReturnFocus) lbReturnFocus.focus();
     }
+    // Click the dark backdrop (not the photo) to close
+    document.getElementById('lightbox').addEventListener('click', e => {
+      if (e.target.id === 'lightbox') closeLightbox();
+    });
     document.addEventListener('keydown', e => {
       if (e.key === 'Escape') closeLightbox();
+      // Keep Tab on the close button while the viewer is open
+      if (e.key === 'Tab' && document.getElementById('lightbox').classList.contains('open')) {
+        e.preventDefault();
+        document.querySelector('.lb-close').focus();
+      }
     });
 
     // Form submit — sends to Formsubmit.co, stays on page, shows success state
