@@ -118,7 +118,7 @@ document.addEventListener('keydown', e => {
   }
 });
 
-// Form submit — sends to Formsubmit.co, stays on page, shows success state
+// Form submit — sends to Formspree (endpoint in the form's action), stays on page, shows success state
 async function handleSubmit(e) {
   e.preventDefault();
   const form    = e.target;
@@ -135,7 +135,7 @@ async function handleSubmit(e) {
   btn.disabled    = true;
 
   try {
-    const res = await fetch('https://formsubmit.co/ajax/Chase@victoryasphaltservices.com', {
+    const res = await fetch(form.action, {
       method:  'POST',
       headers: { 'Accept': 'application/json' },
       body:    new FormData(form)

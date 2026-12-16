@@ -399,13 +399,11 @@
         </div>
       </div>
 
-      <form class="contact-form reveal" id="contactForm" novalidate>
-        <!-- Formsubmit.co config -->
+      <form class="contact-form reveal" id="contactForm" action="https://formspree.io/f/moewlyle" method="POST" novalidate>
+        <!-- Formspree config: subject line of the notification email -->
         <input type="hidden" name="_subject" value="New Estimate Request — Victory Asphalt">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_template" value="table">
-        <!-- Spam trap: hidden from people, bots fill it and Formsubmit drops the submission -->
-        <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
+        <!-- Spam trap: hidden from people, bots fill it and Formspree drops the submission -->
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
 
         <div class="form-row">
           <div class="form-group">
